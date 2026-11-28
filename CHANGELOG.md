@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 2.1.0 — 2026-11-28
 
 - Enh #22: Add PHP 8.6 support.
 - `composer.json` description now matches the package: the ClickHouse analytics schema and its migrations, not event trackers (#20).
