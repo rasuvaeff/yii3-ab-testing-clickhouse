@@ -3,6 +3,7 @@
     "description": "ClickHouse analytics schema and migrations for Yii3 A/B testing",
     "license": "BSD-3-Clause",
     "type": "library",
+    "abandoned": "rasuvaeff/ab-testing-clickhouse",
     "keywords": [
         "ab-testing",
         "experiment",

@@ -8,6 +8,10 @@
 [![License](https://img.shields.io/packagist/l/rasuvaeff/yii3-ab-testing-clickhouse.svg)](LICENSE.md)
 [Русская версия](README.ru.md)
 
+> **This package is frozen.** It is marked abandoned in favour of
+> [`rasuvaeff/ab-testing-clickhouse`](https://packagist.org/packages/rasuvaeff/ab-testing-clickhouse): the tables, the report of a test and its verdict.
+> It is new code with a new contract, there is no upgrade path from 2.x.
+
 The ClickHouse analytics schema for Yii3 A/B testing. It owns the schema v2
 tables that both delivery paths write into, ships their migrations, and gives
 producers a column contract to check against. It does **not** write events.
