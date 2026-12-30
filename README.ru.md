@@ -8,6 +8,10 @@
 [![License](https://img.shields.io/packagist/l/rasuvaeff/yii3-ab-testing-clickhouse.svg)](LICENSE.md)
 [English version](README.md)
 
+> **Пакет заморожен.** Он помечен abandoned в пользу
+> [`rasuvaeff/ab-testing-clickhouse`](https://packagist.org/packages/rasuvaeff/ab-testing-clickhouse): таблицы, отчёт теста и вердикт.
+> Это новый код с новым контрактом, пути обновления с 2.x нет.
+
 Аналитическая схема ClickHouse для A/B-тестирования в Yii3. Пакет владеет
 таблицами схемы v2, в которые пишут оба пути доставки, поставляет их миграции и
 даёт продюсерам контракт колонок для самопроверки. События он **не** пишет.

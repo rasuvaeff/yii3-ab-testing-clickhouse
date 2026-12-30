@@ -11,6 +11,7 @@
         "clickhouse",
         "yii3"
     ],
+    "abandoned": "rasuvaeff/ab-testing-clickhouse",
     "authors": [
         {
             "name": "Victor Razuvaev",

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The package is frozen and marked abandoned in favour of `rasuvaeff/ab-testing-clickhouse`. No code changes.
+
 ## 2.1.0 — 2026-11-28
 
 - Enh #22: Add PHP 8.6 support.
